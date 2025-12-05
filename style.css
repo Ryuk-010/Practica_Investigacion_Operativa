@@ -1,0 +1,115 @@
+body {
+  background:#05070d;
+  color:#eaeaf0;
+  font-family:Arial, sans-serif;
+  margin:0;
+}
+
+header{
+  padding:20px;
+  text-align:center;
+  background:#02030a;
+  border-bottom:1px solid #333;
+}
+
+nav {
+  margin-top:10px;
+}
+
+button{
+  background:#1c1f32;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  margin:4px;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+button:hover{
+  background:#30359b;
+}
+
+main{
+  max-width:800px;
+  margin:auto;
+  padding:20px;
+}
+
+.panel{
+  display:none;
+  margin-top:20px;
+}
+
+.panel.activo{
+  display:block;
+}
+
+label{
+  display:block;
+  margin-top:10px;
+}
+
+input{
+  width:100%;
+  margin-top:4px;
+  background:#000;
+  border:1px solid #333;
+  color:white;
+  padding:6px;
+}
+
+pre{
+  background:#000;
+  padding:10px;
+  border-radius:8px;
+  margin-top:15px;
+  max-height:400px;
+  overflow:auto;
+}
+
+/* para loteria */
+
+.card{
+    border:1px solid #444;
+    border-radius:8px;
+    padding:12px;
+    margin-top:15px;
+    background:#050814;
+}
+
+h3{
+    margin-top:15px;
+    color:#49aaff;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+    font-size:14px;
+}
+
+th{
+    background:#202447;
+    border:1px solid #444;
+    padding:6px;
+}
+
+td{
+    border:1px solid #333;
+    padding:6px;
+    text-align:center;
+}
+
+.tag{
+    color:#72ff72;
+}
+
+.resumen{
+    background:#0d1124;
+    border-left:4px solid #4effae;
+    padding:10px;
+    margin-top:20px;
+}
+
